@@ -5,3 +5,12 @@
     --buttonred: #823B32;
     --sectiongreen: #354638;
 }
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1, h2, h3  {
+    font-family: 'Inika', 'Georgia', serif;
+}
