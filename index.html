@@ -48,7 +48,28 @@
             </a>
         </header>
         <main>
-
+            <!--Herobilden-->
+            <picture>
+                <source
+                type="image/webp"
+                srcset="
+                images/hero-400px.webp 400w,
+                images/hero-800px.webp 800w,
+                images/hero-1200px.webp 1200w,
+                images/hero-1900px.webp 1900w
+                ">
+                <img
+                src="images/hero-fallback-1200px.jpg"
+                srcset="
+                images/hero-fallback-400px.jpg 400w,
+                images/hero-fallback-800px.jpg 800w,
+                images/hero-fallback-1900px.jpg 1900w
+                "
+                width="800"
+                height="600"
+                alt="Röda julgransdekorationer som hänger på en gran"
+                >
+            </picture>
         </main>
         <footer>
             <!--Meny-->
