@@ -6,6 +6,7 @@
     --sectiongreen: #354638;
 }
 
+/*Regler för hela webbplatsen*/
 * {
     margin: 0;
     box-sizing: border-box;
@@ -17,4 +18,9 @@ h1, h2, h3, ul  {
 
 p {
     font-family: 'Nunito Sans', 'Arial', sans-serif;
+}
+
+/*Header*/
+header {
+    background-color: var(--darkbrown);
 }
