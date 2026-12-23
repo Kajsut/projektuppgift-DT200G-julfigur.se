@@ -78,6 +78,27 @@ header div {
     font-size: 2rem;
 }
 
+/*Hur kundvagnssymbolen beteer sig och ser ut*/
+.shoppingcart {
+    position: fixed;
+    right: 1rem;
+    top: 1rem;
+    background-color: var(--light-background-text);
+    color: var(--darkbrown);
+    border-radius: 50%;
+    border: var(--darkbrown) solid 2px;
+    width: 3.5rem;
+    height: 3.5rem;
 
+    /*Kundvagnen är i mitten av cirkeln*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.shoppingcart span {
+    font-size: 1.8rem;
+}
 
 
