@@ -28,28 +28,32 @@
     </head>
     <body>
         <header>
-            <!--Logotyp-->
-            <picture>
-                <source
-                type="image/svg+xml"
-                srcset="images/logo.svg">
-                <img
-                src="images/logo-500px.png"
-                srcset="
-                images/logo-1000px.png 1000w,
-                images/logo-120px.png 120w,
-                images/logo-80px.png 80w"
-                width="500"
-                height="500"
-                alt="Företagets loga, grön gran med texten JulFigur på.">
-            </picture>
-            <!--Meny-->
-            <button class="menubutton">☰</button>
-            <ul>
-                <li><a href=index.html>Hem</a></li>
-                <li><a href=produktsida.html class="active-page">Våra produkter</a></li>
-                <li><a href=omforetaget.html>Om oss</a></li>
-            </ul>
+            <div>
+                <!--Logotyp-->
+                <picture>
+                    <source
+                    type="image/svg+xml"
+                    srcset="images/logo.svg">
+                    <img
+                    src="images/logo-500px.png"
+                    srcset="
+                    images/logo-1000px.png 1000w,
+                    images/logo-120px.png 120w,
+                    images/logo-80px.png 80w"
+                    width="500"
+                    height="500"
+                    alt="Företagets loga, grön gran med texten JulFigur på.">
+                </picture>
+                <!--Meny-->
+                <button class="menubutton">☰</button>
+            </div>
+            <nav class="menu">
+                <ul>
+                    <li><a href=index.html>Hem</a></li>
+                    <li><a href=produktsida.html class="active-page">Våra produkter</a></li>
+                    <li><a href=omforetaget.html>Om oss</a></li>
+                </ul>
+            </nav>
             <!--Kundkorgsknappen-->
             <a class="shoppingcart" href="kundkorg.html">
                 <span class="material-symbols-outlined">
