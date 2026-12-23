@@ -20,7 +20,64 @@ p {
     font-family: 'Nunito Sans', 'Arial', sans-serif;
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/*Hur listorna ser ut*/
+ul {
+    list-style: none;
+}
+
+.menu a, footer a {
+    text-decoration: none;
+    color:var(--light-background-text);
+}
+
+.menu li {
+    padding-top: 0.5rem;
+}
+
+.menu a:hover, footer a:hover {
+    text-decoration: underline;
+}
+
 /*Header*/
 header {
     background-color: var(--darkbrown);
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
 }
+
+header img {
+    width: 30%;
+}
+
+header div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: end;
+}
+
+.menu ul {
+   display: none; 
+   
+} 
+
+.menu.open {
+    display: block;
+}
+
+.menubutton {
+    color: var(--light-background-text);
+    background-color: var(--darkbrown);
+    border: none;
+    font-size: 2rem;
+}
+
+
+
+
