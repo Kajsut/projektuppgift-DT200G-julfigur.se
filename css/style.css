@@ -123,3 +123,10 @@ header div {
 
 
 
+/*Nyhet*/
+.new-figure {
+    margin: 1rem 2rem;
+    background-color: var(--card-background);
+    border: var(--sectiongreen) solid 1px;
+    border-radius: 8px;
+}
