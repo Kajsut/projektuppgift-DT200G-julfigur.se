@@ -261,7 +261,7 @@ footer img {
 }
 
 
-/*PRODUKTUTBUD - UNDERSIDA*/
+/*PRODUKTUTBUD-SIDA*/
 .product-article {
     margin: 1rem;
     background-color: var(--card-background);
@@ -302,7 +302,7 @@ footer img {
 }
 
 
-/*OM OSS - UNDERSIDA*/
+/*OM OSS-SIDA*/
 .about-us {
     margin: auto 2rem 1rem 2rem;
     background-color: var(--card-background);
@@ -312,3 +312,6 @@ footer img {
 .about-us p {
     padding: 0.7rem 1.5rem;
 }
+
+
+/*ENSKILD PRODUKTSIDA*/
