@@ -43,12 +43,14 @@ ul {
     text-decoration: underline;
 }
 
-/*Header*/
+
+/*HEADER*/
 header {
     background-color: var(--darkbrown);
     display: flex;
     flex-direction: column;
     padding: 1rem;
+
 }
 
 header img {
@@ -102,3 +104,7 @@ header div {
 }
 
 
+/*HEROBILD*/
+.hero {
+    margin-top: 0.5rem;
+}
