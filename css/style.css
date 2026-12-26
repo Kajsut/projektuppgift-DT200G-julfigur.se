@@ -141,3 +141,11 @@ header div {
     margin: 0.5rem 0.5rem 1rem;
     float: right;
 }
+
+.new-figure img {
+    width: 350px;
+    height: auto;
+    display: block;
+    margin: auto;
+    border: var(--sectiongreen) solid 2px;
+}
