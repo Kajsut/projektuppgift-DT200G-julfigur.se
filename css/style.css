@@ -176,5 +176,8 @@ header div {
     margin: auto 3rem;
 }
 
-
-
+.new-figure .visitbutton {
+    margin: 1rem auto;
+    display: block;
+    width: fit-content;
+}
