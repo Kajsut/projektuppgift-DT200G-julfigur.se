@@ -61,7 +61,7 @@
                 </span>
             </a>
         </header>
-        <main>
+        <main  class="singel-product">
             <h1>Herr Hjort</h1>
             <!--Stora bilden-->
             <picture class="big-picture">
@@ -82,74 +82,78 @@
                     height="800"
                     alt="Närbild på hjortens överkropp och ansikte, hållandes i en julgran">
             </picture>
-            <!--Bild 1/3 mindre bilder som man kan välja mellan-->
-            <picture class="smal-picture">
-                <source
-                    type="image/webp"
-                    srcset="
-                    images/herrhjort-ansikte-400px.webp 400w,
-                    images/herrhjort-ansikte-800px.webp 800w,
-                    images/herrhjort-ansikte-1200px.webp 1200w
-                    ">
-                    <img
-                    src="images/herrhjort-ansikte-fallback-800px.jpg"
-                    srcset="
-                    images/herrhjort-ansikte-fallback-400px.jpg 400w
-                    images/herrhjort-ansikte-fallback-1200px.jpg 1200w
-                    "
-                    width="300"
-                    height="400"
-                    alt="Närbild på hjortens överkropp och ansikte, hållandes i en julgran">
-            </picture>
-            <!--Bild 2/3 mindre bilder som man kan välja mellan-->
-            <picture class="smal-picture">
-                <source
-                    type="image/webp"
-                    srcset="
-                    images/herrhjort-hela-400px.webp 400w,
-                    images/herrhjort-hela-800px.webp 800w,
-                    images/herrhjort-hela-1200px.webp 1200w
-                    ">
-                    <img
-                    src="images/herrhjort-hela-fallback-800px.jpg"
-                    srcset="
-                    images/herrhjort-hela-fallback-400px.jpg 400w
-                    images/herrhjort-hela-fallback-1200px.jpg 1200w
-                    "
-                    width="300"
-                    height="400"
-                    alt="Helbild på hjorten i den röda rocken.">
-            </picture>
-            <!--Bild 3/3 mindre bilder som man kan välja mellan-->
-            <picture class="smal-picture">
-                <source
-                    type="image/webp"
-                    srcset="
-                    images/herrhjort-baksida-400px.webp 400w,
-                    images/herrhjort-baksida-800px.webp 800w,
-                    images/herrhjort-baksida-1200px.webp 1200w
-                    ">
-                    <img
-                    src="images/herrhjort-baksida-fallback-800px.jpg"
-                    srcset="
-                    images/herrhjort-baksida-fallback-400px.jpg 400w
-                    images/herrhjort-baksida-fallback-1200px.jpg 1200w
-                    "
-                    width="300"
-                    height="400"
-                    alt="Helbild bakifrån på herr hjort">
-            </picture>
+            <div class="pictures-choose">
+                <!--Bild 1/3 mindre bilder som man kan välja mellan-->
+                <picture class="smal-picture">
+                    <source
+                        type="image/webp"
+                        srcset="
+                        images/herrhjort-ansikte-400px.webp 400w,
+                        images/herrhjort-ansikte-800px.webp 800w,
+                        images/herrhjort-ansikte-1200px.webp 1200w
+                        ">
+                        <img
+                        src="images/herrhjort-ansikte-fallback-800px.jpg"
+                        srcset="
+                        images/herrhjort-ansikte-fallback-400px.jpg 400w
+                        images/herrhjort-ansikte-fallback-1200px.jpg 1200w
+                        "
+                        width="300"
+                        height="400"
+                        alt="Närbild på hjortens överkropp och ansikte, hållandes i en julgran">
+                </picture>
+                <!--Bild 2/3 mindre bilder som man kan välja mellan-->
+                <picture class="smal-picture">
+                    <source
+                        type="image/webp"
+                        srcset="
+                        images/herrhjort-hela-400px.webp 400w,
+                        images/herrhjort-hela-800px.webp 800w,
+                        images/herrhjort-hela-1200px.webp 1200w
+                        ">
+                        <img
+                        src="images/herrhjort-hela-fallback-800px.jpg"
+                        srcset="
+                        images/herrhjort-hela-fallback-400px.jpg 400w
+                        images/herrhjort-hela-fallback-1200px.jpg 1200w
+                        "
+                        width="300"
+                        height="400"
+                        alt="Helbild på hjorten i den röda rocken.">
+                </picture>
+                <!--Bild 3/3 mindre bilder som man kan välja mellan-->
+                <picture class="smal-picture">
+                    <source
+                        type="image/webp"
+                        srcset="
+                        images/herrhjort-baksida-400px.webp 400w,
+                        images/herrhjort-baksida-800px.webp 800w,
+                        images/herrhjort-baksida-1200px.webp 1200w
+                        ">
+                        <img
+                        src="images/herrhjort-baksida-fallback-800px.jpg"
+                        srcset="
+                        images/herrhjort-baksida-fallback-400px.jpg 400w
+                        images/herrhjort-baksida-fallback-1200px.jpg 1200w
+                        "
+                        width="300"
+                        height="400"
+                        alt="Helbild bakifrån på herr hjort">
+                </picture>
+            </div>
             <!--Information-->
-            <p>
-                En ståtlig hjort med en tjusig röd rock. Med guldiga detaljer och 
-                stora eleganta horn. Han bär en liten julgran. Den tidlösa designen 
-                gör så att han passar in fint i olika typer av hem.
-            </p>
-            <p><storng>Längd: </storng>36,5 cm</p>
-            <p><storng>Material: </storng>Polyresin</p>
-            <h3>399 kr</h3>
-            <!--Lägg i varukorg-knapp-->
-            <button class="buybutton">Lägg i varukorg</button>
+            <div class="info-product">
+                <p class="textinfo-product">
+                    En ståtlig hjort med en tjusig röd rock. Med guldiga detaljer och 
+                    stora eleganta horn. Han bär en liten julgran. Den tidlösa designen 
+                    gör så att han passar in fint i olika typer av hem.
+                </p>
+                <p><strong>Längd: </strong>36,5 cm</p>
+                <p><strong>Material: </strong>Polyresin</p>
+                <h3>399 kr</h3>
+                <!--Lägg i varukorg-knapp-->
+                <button class="buybutton">Lägg i varukorg</button>
+            </div>
         </main>
         <footer>
             <!--Meny-->

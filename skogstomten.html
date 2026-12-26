@@ -61,7 +61,7 @@
                 </span>
             </a>
         </header>
-        <main>
+        <main class="singel-product">
             <h1>Skogstomten</h1>
             <!--Stora bilden-->
             <picture class="big-picture">
@@ -82,74 +82,78 @@
                     height="800"
                     alt="Närbild på skogstomtens skägg och ansikte, med en ekorre sittandes på axeln">
             </picture>
-            <!--Bild 1/3 mindre bilder som man kan välja mellan-->
-            <picture class="smal-picture">
-                <source
-                    type="image/webp"
-                    srcset="
-                    images/skogstomten-ansikte-400px.webp 400w,
-                    images/skogstomten-ansikte-800px.webp 800w,
-                    images/skogstomten-ansikte-1200px.webp 1200w
-                    ">
-                    <img
-                    src="images/skogstomten-ansikte-fallback-800px.jpg"
-                    srcset="
-                    images/skogstomten-ansikte-fallback-400px.jpg 400w
-                    images/skogstomten-ansikte-fallback-1200px.jpg 1200w
-                    "
-                    width="300"
-                    height="400"
-                    alt="Närbild på skogstomtens skägg och ansikte, med en ekorre sittandes på axeln">
-            </picture>
-            <!--Bild 2/3 mindre bilder som man kan välja mellan-->
-            <picture class="smal-picture">
-                <source
-                    type="image/webp"
-                    srcset="
-                    images/skogstomten-hela-400px.webp 400w,
-                    images/skogstomten-hela-800px.webp 800w,
-                    images/skogstomten-hela-1200px.webp 1200w
-                    ">
-                    <img
-                    src="images/skogstomten-hela-fallback-800px.jpg"
-                    srcset="
-                    images/skogstomten-hela-fallback-400px.jpg 400w
-                    images/skogstomten-hela-fallback-1200px.jpg 1200w
-                    "
-                    width="300"
-                    height="400"
-                    alt="Helbild på skogstomten">
-            </picture>
-            <!--Bild 3/3 mindre bilder som man kan välja mellan-->
-            <picture class="smal-picture">
-                <source
-                    type="image/webp"
-                    srcset="
-                    images/skogstomten-sida-400px.webp 400w,
-                    images/skogstomten-sida-800px.webp 800w,
-                    images/skogstomten-sida-1200px.webp 1200w
-                    ">
-                    <img
-                    src="images/skogstomten-sida-fallback-800px.jpg"
-                    srcset="
-                    images/skogstomten-sida-fallback-400px.jpg 400w
-                    images/skogstomten-sida-fallback-1200px.jpg 1200w
-                    "
-                    width="300"
-                    height="400"
-                    alt="Skogstomten från sidan, en ekorre på axeln och en annan sittandes brevid">
-            </picture>
+            <div class="pictures-choose">
+                <!--Bild 1/3 mindre bilder som man kan välja mellan-->
+                <picture class="smal-picture">
+                    <source
+                        type="image/webp"
+                        srcset="
+                        images/skogstomten-ansikte-400px.webp 400w,
+                        images/skogstomten-ansikte-800px.webp 800w,
+                        images/skogstomten-ansikte-1200px.webp 1200w
+                        ">
+                        <img
+                        src="images/skogstomten-ansikte-fallback-800px.jpg"
+                        srcset="
+                        images/skogstomten-ansikte-fallback-400px.jpg 400w
+                        images/skogstomten-ansikte-fallback-1200px.jpg 1200w
+                        "
+                        width="300"
+                        height="400"
+                        alt="Närbild på skogstomtens skägg och ansikte, med en ekorre sittandes på axeln">
+                </picture>
+                <!--Bild 2/3 mindre bilder som man kan välja mellan-->
+                <picture class="smal-picture">
+                    <source
+                        type="image/webp"
+                        srcset="
+                        images/skogstomten-hela-400px.webp 400w,
+                        images/skogstomten-hela-800px.webp 800w,
+                        images/skogstomten-hela-1200px.webp 1200w
+                        ">
+                        <img
+                        src="images/skogstomten-hela-fallback-800px.jpg"
+                        srcset="
+                        images/skogstomten-hela-fallback-400px.jpg 400w
+                        images/skogstomten-hela-fallback-1200px.jpg 1200w
+                        "
+                        width="300"
+                        height="400"
+                        alt="Helbild på skogstomten">
+                </picture>
+                <!--Bild 3/3 mindre bilder som man kan välja mellan-->
+                <picture class="smal-picture">
+                    <source
+                        type="image/webp"
+                        srcset="
+                        images/skogstomten-sida-400px.webp 400w,
+                        images/skogstomten-sida-800px.webp 800w,
+                        images/skogstomten-sida-1200px.webp 1200w
+                        ">
+                        <img
+                        src="images/skogstomten-sida-fallback-800px.jpg"
+                        srcset="
+                        images/skogstomten-sida-fallback-400px.jpg 400w
+                        images/skogstomten-sida-fallback-1200px.jpg 1200w
+                        "
+                        width="300"
+                        height="400"
+                        alt="Skogstomten från sidan, en ekorre på axeln och en annan sittandes brevid">
+                </picture>
+            </div>
             <!--Information-->
-            <p>
-                Tomten i skogen är vän med alla djuren. Han bär på en lykta och har två 
-                ekorrar vid sin sida. En glad och mysig tomte som glittrar fint i 
-                vinterskenet.
-            </p>
-            <p><storng>Längd: </storng>34,5 cm</p>
-            <p><storng>Material: </storng>Trä</p>
-            <h3>379 kr</h3>
-            <!--Lägg i varukorg-knapp-->
-            <button class="buybutton">Lägg i varukorg</button>
+            <div class="info-product">
+                <p class="textinfo-product">
+                    Tomten i skogen är vän med alla djuren. Han bär på en lykta och har två 
+                    ekorrar vid sin sida. En glad och mysig tomte som glittrar fint i 
+                    vinterskenet.
+                </p>
+                <p><strong>Längd: </strong>34,5 cm</p>
+                <p><strong>Material: </strong>Trä</p>
+                <h3>379 kr</h3>
+                <!--Lägg i varukorg-knapp-->
+                <button class="buybutton">Lägg i varukorg</button>
+            </div>
         </main>
         <footer>
             <!--Meny-->
