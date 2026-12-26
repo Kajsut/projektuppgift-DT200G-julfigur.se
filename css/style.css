@@ -369,3 +369,8 @@ footer img {
     display: block;
     margin: 1rem auto;
 }
+
+/*Den bilden det är fokus på*/
+.this-pic-border {
+    border: var(--darkbrown) solid 4px;
+}
