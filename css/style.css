@@ -211,3 +211,24 @@ header div {
 .popular-article .visitbutton {
     margin: 0.7rem;
 }
+
+
+/*Vilka är vi - förstasidan*/
+.how-are-we {
+    margin: 1.5rem;
+    border-top: var(--sectiongreen) solid 3px;
+    border-bottom: var(--sectiongreen) solid 3px;
+    background-color: var(--card-background);
+}
+
+.how-are-we h2 {
+    margin: 1rem 1rem 0.7rem;
+}
+
+.how-are-we p {
+    margin: auto 1rem;
+}
+
+.how-are-we .visitbutton {
+    margin: 1rem;
+}
