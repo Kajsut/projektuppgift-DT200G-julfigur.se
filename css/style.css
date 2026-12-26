@@ -4,6 +4,7 @@
     --card-background: #C6A982;
     --buttonred: #823B32;
     --sectiongreen: #354638;
+    --buttontext: #ffffff;
 }
 
 /*Regler för hela webbplatsen*/
@@ -34,6 +35,22 @@ main {
     background-color: var(--light-background-text);
     color: var(--darkbrown);
 }
+
+/*Knapparna*/
+.visitbutton {
+    display: inline-block;
+    color: var(--buttontext);
+    background-color: var(--buttonred);
+    border-radius: 10px;
+    padding: 0.5rem 1rem;
+    margin: 0.3rem;
+    text-decoration: none;
+}
+
+.visitbutton:hover {
+    text-decoration: underline;
+}
+
 
 /*Hur listorna ser ut*/
 ul {
@@ -154,3 +171,7 @@ header div {
     text-align: center;
     padding: 0.5rem;
 }
+
+
+
+
