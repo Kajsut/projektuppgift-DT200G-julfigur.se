@@ -127,6 +127,17 @@ header div {
 .new-figure {
     margin: 1rem 2rem;
     background-color: var(--card-background);
-    border: var(--sectiongreen) solid 1px;
+    border: var(--sectiongreen) solid 2px;
     border-radius: 8px;
+    
+}
+
+.new-figure h3 {
+    display: inline-block;
+    color: var(--sectiongreen);
+    border: var(--sectiongreen) solid 2px;
+    border-radius: 8px;
+    padding: 0.2rem 0.7rem;
+    margin: 0.5rem 0.5rem 1rem;
+    float: right;
 }
