@@ -315,3 +315,57 @@ footer img {
 
 
 /*ENSKILD PRODUKTSIDA*/
+.singel-product {
+    padding-top: 1rem;
+}
+
+.singel-product h1 {
+    background-color: var(--card-background);
+    margin: auto 2rem 1rem;
+    border-radius: 8px;
+}
+
+/*Visningsbilden*/
+.big-picture img {
+    max-width: 400px;
+    display: block;
+    margin: 0 auto;
+}
+
+/*Bilderna undertill som man kan välja*/
+.pictures-choose {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 1rem;
+    gap: 1rem;
+}
+
+.info-product {
+    margin: 1rem;
+    background-color: var(--card-background);
+    border-radius: 8px;
+    padding-bottom: 0.7rem;
+}
+
+.info-product p, .info-product h3 {
+    margin: 0.5rem 2rem;
+}
+
+.textinfo-product {
+    padding-top: 1rem;
+}
+
+.info-product h3{
+    text-align: center;
+}
+
+.buybutton {
+    background-color: var(--buttonred);
+    color: var(--buttontext);
+    border: none;
+    border-radius: 10px;
+    padding: 0.5rem 1rem;
+    display: block;
+    margin: 1rem auto;
+}
