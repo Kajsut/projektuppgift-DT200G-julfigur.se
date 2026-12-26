@@ -360,6 +360,7 @@ footer img {
     text-align: center;
 }
 
+/*Knappen - Lägg i varukorg*/
 .buybutton {
     background-color: var(--buttonred);
     color: var(--buttontext);
@@ -368,6 +369,15 @@ footer img {
     padding: 0.5rem 1rem;
     display: block;
     margin: 1rem auto;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    transition: 0.2s ease;
+}
+
+.buybutton:hover {
+    transform: translate(2px, -2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
 }
 
 /*Den bilden det är fokus på*/
