@@ -181,3 +181,33 @@ header div {
     display: block;
     width: fit-content;
 }
+
+
+/*Populära produkter*/
+.popular-now {
+    background-color: var(--sectiongreen);
+    color: var(--light-background-text);
+    text-align: center;
+    padding: 1rem;
+}
+
+.popular-article {
+    background-color: var(--card-background);
+    color: var(--darkbrown);
+    margin: 1rem auto;
+    border-radius: 8px;
+}
+
+.popular-article h2 {
+    padding: 1rem;
+}
+
+.popular-article img {
+    width: 340px;
+    height: auto;
+    border: var(--sectiongreen) solid 2px;
+}
+
+.popular-article .visitbutton {
+    margin: 0.7rem;
+}
