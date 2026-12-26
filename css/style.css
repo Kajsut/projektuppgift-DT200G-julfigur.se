@@ -261,7 +261,7 @@ footer img {
 }
 
 
-/*PRODUKTUTBUD-SIDA*/
+/*PRODUKTUTBUD - UNDERSIDA*/
 .product-article {
     margin: 1rem;
     background-color: var(--card-background);
@@ -299,4 +299,16 @@ footer img {
     align-items: center;
     justify-content: center;
     text-decoration: none;
+}
+
+
+/*OM OSS - UNDERSIDA*/
+.about-us {
+    margin: auto 2rem 1rem 2rem;
+    background-color: var(--card-background);
+    border-radius: 8px;
+}
+
+.about-us p {
+    padding: 0.7rem 1.5rem;
 }
