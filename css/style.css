@@ -149,3 +149,8 @@ header div {
     margin: auto;
     border: var(--sectiongreen) solid 2px;
 }
+
+.new-figure h2 {
+    text-align: center;
+    padding: 0.5rem;
+}
