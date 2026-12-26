@@ -132,6 +132,33 @@ header div {
 }
 
 
+
+/*Footer*/
+footer {
+    background-color: var(--darkbrown);
+    color: var(--light-background-text);
+    text-align: center;
+    padding: 1rem;
+}
+
+footer li {
+    margin-bottom: 1rem;
+}
+
+footer ul {
+    padding: 0;
+}
+
+footer div {
+    margin: 1rem;
+}
+
+footer img {
+    width: 30%;
+}
+
+
+
 /*Herobild*/
 .hero {
     margin-top: 0.5rem;
