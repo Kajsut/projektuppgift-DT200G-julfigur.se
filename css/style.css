@@ -16,6 +16,11 @@ h1, h2, h3, ul  {
     font-family: 'Inika', 'Georgia', serif;
 }
 
+h1 {
+    text-align: center;
+    padding: 0.4rem;
+}
+
 p {
     font-family: 'Nunito Sans', 'Arial', sans-serif;
 }
@@ -49,7 +54,7 @@ ul {
 }
 
 
-/*HEADER*/
+/*Header*/
 header {
     background-color: var(--darkbrown);
     display: flex;
@@ -109,9 +114,12 @@ header div {
 }
 
 
-/*HEROBILD*/
+/*Herobild*/
 .hero {
     margin-top: 0.5rem;
     max-height: 270px;
     object-fit: cover;
 }
+
+
+
