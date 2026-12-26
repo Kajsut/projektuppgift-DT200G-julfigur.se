@@ -158,14 +158,13 @@ footer img {
 }
 
 
-
+/*FÖRSTASIDAN*/
 /*Herobild*/
 .hero {
     margin-top: 0.5rem;
     max-height: 270px;
     object-fit: cover;
 }
-
 
 
 /*Nyhet*/
@@ -259,4 +258,45 @@ footer img {
 
 .how-are-we .visitbutton {
     margin: 1rem;
+}
+
+
+/*PRODUKTUTBUD-SIDA*/
+.product-article {
+    margin: 1rem;
+    background-color: var(--card-background);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.product-article img {
+    width: 300px;
+    height: auto;
+    margin-top: 1.5rem;
+}
+
+.product-article div {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    padding-bottom: 0.5rem;
+}
+
+.product-article span {
+    background-color: var(--light-background-text);
+    color: var(--buttonred);
+    border: var(--buttonred) 3px solid;
+
+    /*Rund symbol*/
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+
+    /*Kundvagnen är i mitten av cirkeln*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
 }
