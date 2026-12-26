@@ -107,4 +107,6 @@ header div {
 /*HEROBILD*/
 .hero {
     margin-top: 0.5rem;
+    max-height: 270px;
+    object-fit: cover;
 }
