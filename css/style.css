@@ -431,7 +431,7 @@ footer img {
     /*Nyhet*/
     .new-figure {
         max-width: 800px;
-        margin:1rem auto;
+        margin: 1rem auto;
     }
 
     .new-bigscreen {
@@ -459,6 +459,23 @@ footer img {
     .popular-article {
         max-width: 450px;
         min-width: 400px;
+    }
+
+    /*Vilka är vi*/
+    .how-are-we {
+        max-width: 750px;
+        margin: 1.5rem auto;
+    }
+
+    .how-are-we h2,
+    .how-are-we .visitbutton {
+        margin: 1rem 2.7rem;
+    }
+
+    .how-are-we-text {
+        display: flex;
+        margin: auto 2rem;
+        
     }
 
 }
