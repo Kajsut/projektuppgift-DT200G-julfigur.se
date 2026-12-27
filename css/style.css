@@ -475,7 +475,20 @@ footer img {
     .how-are-we-text {
         display: flex;
         margin: auto 2rem;
-        
+    }
+
+
+    /*PRODUKTUTBUD-SIDA*/
+    .product-article {
+        max-width: 450px;
+        min-width: 400px;
+    }
+
+    .all-product-article {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        margin: 0 2rem;
     }
 
 }
