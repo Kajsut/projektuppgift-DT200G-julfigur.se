@@ -324,6 +324,7 @@ footer img {
 
 .about-us p {
     padding: 0.7rem 1.5rem;
+    max-width: 60ch;
 }
 
 
