@@ -427,6 +427,19 @@ footer img {
         gap: 3rem;
     }
 
+    /*Footer*/
+    footer ul {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 3rem;
+        padding-top: 1rem;
+    }
+
+    footer img {
+        margin: 1rem auto;
+    }
+
     /*FÖRSTASIDAN*/
     /*Nyhet*/
     .new-figure {
