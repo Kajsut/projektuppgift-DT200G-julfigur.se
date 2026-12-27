@@ -231,6 +231,9 @@ footer img {
     color: var(--darkbrown);
     margin: 1rem auto;
     border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .popular-article h2 {
@@ -245,6 +248,7 @@ footer img {
 
 .popular-article .visitbutton {
     margin: 0.7rem;
+    width: fit-content;
 }
 
 
