@@ -176,7 +176,9 @@ footer img {
     background-color: var(--card-background);
     border: var(--sectiongreen) solid 2px;
     border-radius: 8px;
-    
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
 }
 
 .new-figure h3 {
@@ -186,7 +188,9 @@ footer img {
     border-radius: 8px;
     padding: 0.2rem 0.7rem;
     margin: 0.5rem 0.5rem 1rem;
-    float: right;
+    width: fit-content;
+    align-self: flex-end;
+    
 }
 
 .new-figure img {
