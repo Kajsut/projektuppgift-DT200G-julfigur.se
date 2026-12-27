@@ -167,6 +167,7 @@ footer img {
 .hero {
     margin-top: 0.5rem;
     max-height: 270px;
+    width: 100%;
     object-fit: cover;
 }
 
@@ -417,6 +418,7 @@ footer img {
     header img {
         margin: auto;
         display: flex;
+        width: 35%;
     }
 
     header ul {
@@ -424,5 +426,9 @@ footer img {
         flex-direction: row;
         gap: 3rem;
     }
+
+    /*Herobild*/
+
+
 
 }
