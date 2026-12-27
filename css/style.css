@@ -410,5 +410,14 @@ footer img {
         display: block;
     }
 
+    header {
+        align-items: center;
+    }
+
+    header img {
+        margin: auto;
+        display: flex;
+    }
+
 
 }
