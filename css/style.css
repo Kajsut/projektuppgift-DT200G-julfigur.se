@@ -96,7 +96,7 @@ header div {
     
 }
 
-.menu ul {
+.menu {
    display: none; 
    
 } 
@@ -400,6 +400,15 @@ footer img {
 /*Regler för större skärmar*/
 @media (min-width: 768px) {
 
+    /*HEADER*/
+    /*Tar bort menyknappen*/
+    .menubutton {
+        display: none;
+    }
 
-    
+    .menu { 
+        display: block;
+    }
+
+
 }
