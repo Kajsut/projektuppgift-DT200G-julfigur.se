@@ -396,3 +396,10 @@ footer img {
 .this-pic-border {
     border: var(--darkbrown) solid 4px;
 }
+
+/*Regler för större skärmar*/
+@media (min-width: 768px) {
+
+
+    
+}
