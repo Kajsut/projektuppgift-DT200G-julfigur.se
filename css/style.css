@@ -449,6 +449,16 @@ footer img {
         max-width: 40ch;
     }
    
-
+    /*Populära just nu*/
+    .all-popular-article {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 0.3rem;
+    }
+    .popular-article {
+        max-width: 450px;
+        min-width: 400px;
+    }
 
 }
