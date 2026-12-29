@@ -379,6 +379,31 @@ footer img {
     border: 0;
     background: none;
     cursor: pointer;
+    position: relative;
+}
+
+/*Startknappen på de små bilderna*/
+.play-icon {
+    /*Vart den ligger på bilden*/
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    /*Hur den ser ut*/
+    background-color: var(--darkbrown);
+    color: var(--light-background-text);
+    border: var(--light-background-text) solid 1px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 19px;
+    
+    /*Att knappen ligger i mitten*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
 }
 
 /*Knappen - Lägg i varukorg*/
