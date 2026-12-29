@@ -374,6 +374,13 @@ footer img {
     text-align: center;
 }
 
+.smal-picture-button{
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+}
+
 /*Knappen - Lägg i varukorg*/
 .buybutton {
     background-color: var(--buttonred);
