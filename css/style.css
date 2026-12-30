@@ -316,6 +316,13 @@ footer img {
     text-decoration: none;
 }
 
+.shopping-from-allproducts {
+    border: none;
+    background-color: var(--card-background);
+    color: var(--card-background);
+    cursor: pointer;
+}
+
 /*När något lägs i varukorgen*/
 #notify {
     width: 100%;
