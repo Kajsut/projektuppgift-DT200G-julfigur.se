@@ -129,6 +129,8 @@ header div {
     align-items: center;
     justify-content: center;
     text-decoration: none;
+
+    z-index: 11;
 }
 
 .shoppingcart span {
@@ -328,6 +330,8 @@ footer img {
     transform: scaleY(0);
     transform-origin: top;
     transition: transform 0.5s e;
+
+    z-index: 10;
 
 }
 
