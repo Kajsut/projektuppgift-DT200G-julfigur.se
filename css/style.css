@@ -314,6 +314,27 @@ footer img {
     text-decoration: none;
 }
 
+/*När något lägs i varukorgen*/
+#notify {
+    width: 100%;
+    line-height: 60px;
+    position: fixed;
+    top: 0;
+    text-align: center;
+    background-color: var(--sectiongreen);
+    color: var(--buttontext);
+
+    /*Hur den rullar ner på sidan*/
+    transform: scaleY(0);
+    transform-origin: top;
+    transition: transform 0.5s e;
+
+}
+
+#notify.visible { 
+    height: 60px;
+    transform: scaleY(1);
+}
 
 /*OM OSS-SIDA*/
 .about-us {
