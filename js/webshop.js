@@ -372,3 +372,10 @@ function emptyBasket(conf = true) {
  * All kod här efter är skriven av Kajsa Widén.
  * 
  */
+const menuButton = document.querySelector(".menubutton");
+const menuLi = document.querySelector(".menu");
+
+// Hamburgarmenyknapp öppnar och stänger menyn
+menuButton.addEventListener("click", function(){
+    menuLi.classList.toggle("open");
+})
