@@ -74,6 +74,9 @@ ul {
     text-decoration: underline;
 }
 
+body {
+    background-color: var(--light-background-text);
+}
 
 /*Header*/
 header {
@@ -478,6 +481,8 @@ footer img {
 
     header {
         align-items: center;
+        margin: 3px 3px 0px 3px;
+        border-radius: 10px 10px 0px 0px;
     }
 
     header img {
