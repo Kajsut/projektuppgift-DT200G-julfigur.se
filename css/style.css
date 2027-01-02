@@ -481,7 +481,7 @@ td {
 }
 
 table img {
-    max-width: 12vw;
+    max-width: 70px;
 }
 
 /*Summrering för varukorgen*/
@@ -653,6 +653,11 @@ table img {
     .all-about-us picture {
         grid-column: 2;
         grid-row: 1/3;
+    }
+
+    /*KUNDKORG-SIDA*/
+    . {
+        
     }
 
 }
