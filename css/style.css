@@ -506,7 +506,7 @@ table img {
     color: var(--buttontext);
     background-color: var(--sectiongreen);
     border: var(--buttontext) solid 1px;
-    padding: 1rem;
+    padding: 0.8rem;
     font-size: 1.1rem;
 }
 
