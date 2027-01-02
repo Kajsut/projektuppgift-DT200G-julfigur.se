@@ -656,8 +656,20 @@ table img {
     }
 
     /*KUNDKORG-SIDA*/
-    . {
-        
+    .table-sum {
+        display: flex;
+        flex-direction: row;
+        gap: 2rem;
     }
 
+    table {
+        background-color: var(--card-background);
+        border-radius: 10px;
+        padding: 1rem;
+        min-width: 500px;
+    }
+    .sum-cart {
+        height: max-content;
+        width: 500px;
+    }
 }

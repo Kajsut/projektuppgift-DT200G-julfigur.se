@@ -59,24 +59,26 @@
         </header>
         <main class="cart">
             <h1>Din varukorg</h1>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Bild</th>
-                        <th>Artikelnummer</th>
-                        <th>Varunamn</th>
-                        <th>Antal</th>
-                        <th>Pris</th>
-                    </tr>
-                </thead>
-                <tbody id="checkout"></tbody>
-            </table>
-            <div class="sum-cart">
-                <h2>Din order</h2>
-                <p>Antal varor: <span class="items-in-basket"></span></p>
-                <p>Total summa: <span class="total-sum"></span></p>
-            <button onclick="checkoutBasket()" class="complete-buy-button">Slutför köpet</button>
-            <button onclick="emptyBasket()" class="empty-button">Töm varukorgen</button>
+            <div class="table-sum">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Bild</th>
+                            <th>Artikelnummer</th>
+                            <th>Varunamn</th>
+                            <th>Antal</th>
+                            <th>Pris</th>
+                        </tr>
+                    </thead>
+                    <tbody id="checkout"></tbody>
+                </table>
+                <div class="sum-cart">
+                    <h2>Din order</h2>
+                    <p>Antal varor: <span class="items-in-basket"></span></p>
+                    <p>Total summa: <span class="total-sum"></span></p>
+                    <button onclick="checkoutBasket()" class="complete-buy-button">Slutför köpet</button>
+                    <button onclick="emptyBasket()" class="empty-button">Töm varukorgen</button>
+                </div>
             </div>
         </main>
         <footer>
