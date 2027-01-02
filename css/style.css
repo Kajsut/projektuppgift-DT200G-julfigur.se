@@ -670,10 +670,13 @@ table img {
 
     .singel-product h1 {
         grid-area: heading;
+        margin: 0;
     }
 
     .big-picture {
         grid-area: picture;
+        margin-top: 16px;
+        justify-self: start;
     }
 
     .pictures-choose {
@@ -683,16 +686,18 @@ table img {
 
     .info-product {
         grid-area: info;
+
     }
 
     /*Regler för de små bildknapparna*/
     .pictures-choose {
         display: flex;
         flex-direction: column;
+        justify-content: start;
     }
 
     .pictures-choose img {
-        max-height: 170px;
+        max-height: 150px;
         width: auto;
     }
 
