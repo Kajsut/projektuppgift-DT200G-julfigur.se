@@ -467,6 +467,24 @@ footer img {
     border: var(--darkbrown) solid 4px;
 }
 
+
+/*KUNDKORGS - SIDA*/
+table {
+    text-align: center;
+    color: var(--darkbrown);
+}
+
+td {
+    border-bottom: var(--darkbrown) solid 3px;
+    padding: 8px 12px;
+}
+
+table img {
+    max-width: 15vw;
+}
+
+
+
 /*Regler för större skärmar*/
 @media (min-width: 768px) {
 
