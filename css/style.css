@@ -659,9 +659,11 @@ table img {
     /*Ändrar ordning på elementen i sidan*/
     .singel-product {
         display: grid;
+        grid-template-columns: 1fr 2fr 2fr;
         grid-template-areas: 
         "heading heading heading"
         "buttons picture info";
+        margin: 1.5rem;
     }
 
     .singel-product h1 {
@@ -678,6 +680,17 @@ table img {
 
     .info-product {
         grid-area: info;
+    }
+
+    /*Regler för de små bildknapparna*/
+    .pictures-choose {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .pictures-choose img {
+        max-height: 170px;
+        width: auto;
     }
 
     /*KUNDKORG-SIDA*/
