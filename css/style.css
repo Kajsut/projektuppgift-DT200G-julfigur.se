@@ -664,6 +664,8 @@ table img {
         "heading heading heading"
         "buttons picture info";
         margin: 1.5rem;
+        max-width: 80%;
+        margin: 1rem auto;
     }
 
     .singel-product h1 {
