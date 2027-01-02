@@ -676,6 +676,7 @@ table img {
 
     .pictures-choose {
         grid-area: buttons;
+        justify-self: end;
     }
 
     .info-product {
